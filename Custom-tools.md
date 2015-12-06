@@ -1,6 +1,6 @@
-In ModPE there is no capabilities to create a tool. Fortunately, there are workarounds you can use anyway! This page has examples of custom tools. Currently there is no custom bow, however I may be able to do this in future.
+In ModPE there is no capabilities to create a tool. Fortunately, there are workarounds you can use anyway! This page has examples of custom tools. Currently there is no custom bow, however I may be able to do this in future.  
 
-**## Custom sword**
+**## Custom sword**  
 
 `
 var yourSwordId = 4000;
@@ -17,10 +17,10 @@ function attackHook(attacker, victim) {
 }
 `
 
-**## Custom tool**
-This can work with any tool (pickaxe, axe, shovel)
+**## Custom tool**  
+This can work with any tool (pickaxe, axe, shovel)  
 
-In this example I make a pickaxe.
+In this example I make a pickaxe.  
 `
 var yourToolId = 3999;
 
