@@ -2,8 +2,7 @@ In ModPE there is no capabilities to create a tool. Fortunately, there are worka
 
 **## Custom sword**  
 
-`
-var yourSwordId = 4000;
+`var yourSwordId = 4000;
 var yourSwordDamage = 3; //Bear in mind that this is in half-hearts and would be 4 as the attack does 1 damage by default.
 
 function newLevel() {
@@ -14,14 +13,12 @@ function attackHook(attacker, victim) {
   if(attacker==Player.getEntity()&&Player.getCarriedItem()==yourSwordId) {
     Entity.setHealth(victim, Entity.getHealth(victim)-yourSwordDamage);
   }
-}
-`
+}`
 
 **## Custom tool**  
 This can work with any tool (pickaxe, axe, shovel)  
 
 In this example I make a pickaxe.  
-`
 var yourToolId = 3999;
 
 //Put into oldDestroyTimes the block id and its destroy time in the format of [id, time]. Find destroy times on this page: http://minecraft.gamepedia.com/Breaking#Blocks_by_hardness - look at hardness.
